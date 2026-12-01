@@ -6,8 +6,6 @@ We're proposing a **System Information Ontology**. When we consider what an LLM 
 
 We’d like your feedback: how can we make this ontology durable, so it works today and tomorrow? What have we missed, what don't we need?
 
-[View the one-page graphic](./sio-self-knowledge.png)
-
 ## Two ways to describe the same system
 
 Let's use an example. You ask your AI assistant to email Sam. “Sent,” it replies. Then you open your outbox. Next to the message to Sam, the app says **Waiting to send**. Your laptop is offline. The mail app can show you what happened. Could the assistant see that same information when it answered?
